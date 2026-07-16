@@ -1,16 +1,1 @@
-<input type="file" id="imageInput" />
-<button onclick="uploadImage()">Upload</button>
-<script>
-  function uploadImage() {
-    const file = document.getElementById('imageInput').files[0];
-    const reader = new FileReader();
-    reader.onload = function(e) {
-      // هنا هتحطي رابط الـ Web App بتاع الـ Google Sheets اللي عملناه قبل كده
-      fetch("رابط_الـ_Web_App_بتاعك_هنا", {
-        method: "POST",
-        body: JSON.stringify({ image: e.target.result })
-      });
-    };
-    reader.readAsDataURL(file);
-  }
-</script>
+https://script.google.com/macros/s/AKfycbzppB0p9iPUzxIP6Z4E3yUaujiqKDNCE4pYYE8RZF7dZJtr3eWUKjwKWchpBoulu59m/exec
